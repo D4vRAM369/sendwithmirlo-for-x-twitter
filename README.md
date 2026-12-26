@@ -106,6 +106,28 @@ and how often to check (0 = never). For **Apply** to start Syncthing, enable it 
   <img src="screenshots/notifications-en.png" width="420" alt="Three notifications: Waiting for Mirlo: 18 with an Apply button; Syncing with Mirlo-desktop; Synced. Saved in Mirlo-desktop: 18.">
 </p>
 
+### 7. From the computer's browser too (optional)
+
+This module covers the X app on Android. To save posts while you use X in a browser on the computer there is the
+**Send to Mirlo** userscript (*Enviar a Mirlo* in Spanish), from [Mirlo-desktop](https://github.com/D4vRAM369/Mirlo-desktop):
+it adds **Send to Mirlo** to the **Share** menu on x.com and opens Mirlo-desktop directly, no Syncthing involved.
+
+**With the guide (Mirlo-desktop 0.3.0 or later):** in the top bar, **Integrate with X**.
+
+1. Pick your browser and install the userscript manager it points to: Violentmonkey on Firefox or Tampermonkey on
+   Chrome, Edge, Brave and Chromium.
+2. On Chromium browsers only: turn on "Allow User Scripts" in the extension's details.
+3. Click **Install script** and confirm it in the browser.
+4. Click **Check** and then, on X, **Connect to Mirlo**. When Mirlo receives the greeting it shows "✓ Connected to X".
+
+With the AppImage, first click **Allow Mirlo links** so it registers `mirlo://` links.
+
+**By hand:** install [Violentmonkey](https://violentmonkey.github.io/) or [Tampermonkey](https://www.tampermonkey.net/),
+then **Send to Mirlo** from [Greasy Fork](https://greasyfork.org/scripts/606812-enviar-a-mirlo) or by opening
+[mirlo-x.user.js](https://github.com/D4vRAM369/Mirlo-desktop/raw/main/userscript/mirlo-x.user.js), and reload X.
+
+On X: **Share ▸ Send to Mirlo**. The first time, the browser asks whether it may open Mirlo.
+
 ## Troubleshooting
 
 ```
